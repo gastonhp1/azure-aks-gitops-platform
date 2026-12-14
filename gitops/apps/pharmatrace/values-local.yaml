@@ -3,8 +3,8 @@ env: local
 # (signed GHCR images pinned by digest; offline: `make minikube-pharmatrace` + pharmatrace/*:0.1.0)
 images:
   backend:
-    tag: "sha-f56bbef"
-    digest: "sha256:b07776e0020bb12bdd895055b2854e4351ec0debbd2d4d9eef420f75bcd83093"
+    tag: "sha-17a19e8"
+    digest: "sha256:cbd43162a7be21a704d6e366c97f290de0cf435bca29c248e0efae8204822c28"
     repository: ghcr.io/gastonhp1/pharmatrace-api
   ui:
     tag: "sha-a306e8d"

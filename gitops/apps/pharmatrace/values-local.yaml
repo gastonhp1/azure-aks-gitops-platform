@@ -7,8 +7,8 @@ images:
     digest: "sha256:cbd43162a7be21a704d6e366c97f290de0cf435bca29c248e0efae8204822c28"
     repository: ghcr.io/gastonhp1/pharmatrace-api
   ui:
-    tag: "sha-a306e8d"
-    digest: "sha256:68af4cc7aee4bf79012c10525f06a032a3c89037db5ae7f5dbc1c5786bf009b5"
+    tag: "sha-c5692a0"
+    digest: "sha256:3f1658361a46ae18238e7a5054c6843b37bd45066e42398bf30dbdeedff05ccd"
     repository: ghcr.io/gastonhp1/pharmatrace-ui
 backend:
   authDisabled: true
